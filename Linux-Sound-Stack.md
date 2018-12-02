@@ -1,3 +1,5 @@
+This article is intended to give a visual representation of Linux-base OS sound architecture.
+
                             Kernel
                               |
                               V
